@@ -2,8 +2,6 @@
 
 Adjacent Fibonacci numbers merge.
 
-Built by Shimran Alam with Gemini Canvas. Live and playable.
-
-Play: https://share.gemini.google/PWwSIepjN9RJ
+A project by Shimran Alam.
 
 ![Fibonacci 2584 demo](demo.svg)
